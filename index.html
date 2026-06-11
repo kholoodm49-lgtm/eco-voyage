@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoVoyage — Live green, travel light. Track your eco habits and inspire sustainable living." />
+  <title>EcoVoyage — Live Green, Travel Light</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════
+       HEADER / NAVIGATION
+  ════════════════════════════════════════════ -->
+  <header id="header" role="banner">
+    <div class="container">
+      <nav class="nav-inner" aria-label="Main navigation">
+
+        <!-- Logo -->
+        <a href="#home" class="nav-logo" aria-label="EcoVoyage home">
+          <img src="assets/images/logo.png" alt="EcoVoyage leaf logo" onerror="this.style.display='none'" />
+          Eco<span>Voyage</span>
+        </a>
+
+        <!-- Nav links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#eco-tips">Eco Tips</a></li>
+          <li><a href="#tracker">Tracker</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <a href="#contact" class="btn btn-primary nav-cta" aria-label="Join the Movement">
+          🌿 Join the Movement
+        </a>
+
+        <!-- Hamburger -->
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════════════════════════════════════
+         HERO SECTION
+    ════════════════════════════════════════════ -->
+    <section id="home" aria-label="Hero">
+      <div class="container">
+        <div id="hero">
+
+          <!-- Left: Content -->
+          <div class="hero-content fade-up">
+            <div class="hero-eyebrow">
+              <span class="dot"></span>
+              Sustainability starts here
+            </div>
+
+            <h1 class="hero-title">
+              Small Choices.<br /><em>Big Impact.</em>
+            </h1>
+
+            <p class="hero-para">
+              Every eco-friendly choice ripples outward. EcoVoyage helps you track daily habits, learn sustainable practices, and join a global community committed to protecting our planet — one step at a time.
+            </p>
+
+            <div class="hero-btns">
+              <a href="#tracker" class="btn btn-primary">🌱 Start Tracking</a>
+              <a href="#about"   class="btn btn-outline">Learn More →</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong data-target="42000" data-suffix="+">0+</strong>
+                <span>Active members</span>
+              </div>
+              <div class="hero-stat">
+                <strong data-target="18" data-suffix="K">0K</strong>
+                <span>Tons CO₂ saved</span>
+              </div>
+              <div class="hero-stat">
+                <strong data-target="96" data-suffix="%">0%</strong>
+                <span>Satisfaction rate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Visual -->
+          <div class="hero-visual fade-up">
+            <div class="hero-img-wrap">
+              <img
+                src="assets/images/hero.jpg"
+                data-img="transport_foot"
+                alt="Eco monitoring scene — woman in nature with digital dashboard"
+              />
+            </div>
+            <div class="hero-badge">
+              <div class="badge-icon">🌍</div>
+              <div>
+                <strong>Planet-Positive</strong>
+                <span>Certified eco community</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         ABOUT SECTION
+    ════════════════════════════════════════════ -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Image mosaic -->
+          <div class="about-img-mosaic fade-up">
+            <div class="mosaic-main">
+              <img
+                src="assets/images/solar.jpg"
+                data-img="solar"
+                alt="Solar panels and wind turbines in a green field"
+              />
+            </div>
+            <div class="mosaic-sm">
+              <img
+                src="assets/images/trees.jpg"
+                data-img="trees"
+                alt="Hand planting a tree in a garden"
+              />
+            </div>
+            <div class="mosaic-sm">
+              <img
+                src="assets/images/trans_eco.jpg"
+                data-img="trans_eco"
+                alt="Eco-friendly public transport trolleybus"
+              />
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about-text fade-up">
+            <span class="section-label">About EcoVoyage</span>
+            <h2 id="about-title" class="section-title" style="text-align:left">
+              We help you live lighter on the Earth
+            </h2>
+            <p>
+              EcoVoyage is a sustainability platform built for people who want to make real change in their daily lives. We combine habit tracking, eco education, and community support to make green living easy and rewarding.
+            </p>
+            <p>
+              Whether you're just starting your eco journey or already a seasoned environmentalist, our tools adapt to you — celebrating every step forward.
+            </p>
+
+            <div class="about-features">
+              <div class="about-feat"><span class="feat-icon">📊</span> Daily Tracking</div>
+              <div class="about-feat"><span class="feat-icon">🌿</span> Eco Tips</div>
+              <div class="about-feat"><span class="feat-icon">🏅</span> Rewards</div>
+              <div class="about-feat"><span class="feat-icon">🌍</span> Community</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Three feature cards -->
+        <div class="about-cards">
+          <article class="about-card fade-up">
+            <div class="card-icon">📈</div>
+            <h3>Track Daily Habits</h3>
+            <p>Log your water use, electricity, transport choices, and food waste. Watch your footprint shrink in real time.</p>
+          </article>
+          <article class="about-card fade-up">
+            <div class="card-icon">🌱</div>
+            <h3>Reduce Your Footprint</h3>
+            <p>Personalised insights show exactly where to cut emissions — and how much impact each change makes.</p>
+          </article>
+          <article class="about-card fade-up">
+            <div class="card-icon">📚</div>
+            <h3>Learn Sustainable Practices</h3>
+            <p>Curated tips, guides, and success stories from real people making real change around the world.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         DAILY ECO TIPS
+    ════════════════════════════════════════════ -->
+    <section id="eco-tips" aria-labelledby="tips-title">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Daily Eco Tips</span>
+          <h2 id="tips-title" class="section-title">Simple habits, serious change</h2>
+          <p class="section-sub">Eight actions you can start today — each one chosen for its real-world impact.</p>
+        </div>
+
+        <div class="tips-grid">
+
+          <!-- Tip 1: Save Water -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/save_water.jpg"
+                data-img="water_cons"
+                alt="Save water illustration"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">💧</div>
+              <h3>Save Water</h3>
+              <p>Fix leaks, shorten showers, and collect rainwater for gardens. Small habits save thousands of litres yearly.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 2: LED Lighting -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/led.jpg"
+                data-img="solar"
+                alt="LED energy-saving lighting"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">💡</div>
+              <h3>Use LED Lighting</h3>
+              <p>LEDs use up to 80% less energy than incandescent bulbs and last 25× longer — better for the planet and your wallet.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 3: Recycle Materials -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/recycle.jpg"
+                data-img="waste"
+                alt="Recycling materials"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">♻️</div>
+              <h3>Recycle Materials</h3>
+              <p>Sort your plastic, glass, and paper. Recycling one tonne of paper saves 17 trees and 7,000 gallons of water.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 4: Reusable Bottles -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/reusable_bootles.jpg"
+                data-img="trans_eco"
+                alt="Reusable water bottles in nature"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">🍶</div>
+              <h3>Reusable Bottles</h3>
+              <p>Switching to a reusable bottle eliminates up to 156 plastic bottles per person every year.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 5: Reduce Food Waste -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/food.jpg"
+                data-img="waste"
+                alt="Reduce food waste illustration"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">🥗</div>
+              <h3>Reduce Food Waste</h3>
+              <p>Plan meals, use leftovers creatively, and store food properly. One-third of all food produced globally is wasted.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 6: Compost Naturally -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/compost_organic_waste.jpg"
+                data-img="waste"
+                alt="Composting organic waste"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">🌿</div>
+              <h3>Compost Naturally</h3>
+              <p>Turn kitchen scraps into rich compost for your garden. Composting diverts organic waste from landfills.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 7: Public Transport -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/trans_eco.jpg"
+                data-img="trans_eco"
+                alt="Eco-friendly public transport bus"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">🚌</div>
+              <h3>Choose Public Transport</h3>
+              <p>One full bus takes 40+ cars off the road. Walking and cycling add health benefits on top of the eco gains.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Tip 8: Plant More Trees -->
+          <article class="tip-card fade-up">
+            <div class="tip-img">
+              <img
+                src="assets/images/garden.jpg"
+                data-img="trees"
+                alt="People planting trees in a garden"
+              />
+            </div>
+            <div class="tip-body">
+              <div class="tip-icon">🌳</div>
+              <h3>Plant More Trees</h3>
+              <p>A single mature tree absorbs 22 kg of CO₂ per year. Community planting events multiply that impact fast.</p>
+              <a href="#contact" class="btn btn-primary btn-sm">Learn More</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         ECO TRACKER DASHBOARD
+    ════════════════════════════════════════════ -->
+    <section id="tracker" aria-labelledby="tracker-title">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Eco Tracker</span>
+          <h2 id="tracker-title" class="section-title">Your sustainability dashboard</h2>
+          <p class="section-sub">Monitor the four key areas of your environmental footprint — all in one place.</p>
+        </div>
+
+        <div class="tracker-grid">
+
+          <!-- Card 1: Electricity -->
+          <article class="tracker-card fade-up">
+            <div class="tracker-img">
+              <img
+                src="assets/images/elec.jpg"
+                data-img="solar"
+                alt="Electricity usage — solar panels and wind turbines"
+              />
+            </div>
+            <div class="tracker-body">
+              <div class="tag">⚡ Energy</div>
+              <h3>Electricity Usage</h3>
+              <p>Track your household kWh and see how switching to renewables lowers your bill and your carbon output.</p>
+              <div class="progress-wrap">
+                <div class="progress-header">
+                  <span>Monthly target</span><span>68% efficient</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="68%" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Water -->
+          <article class="tracker-card fade-up">
+            <div class="tracker-img">
+              <img
+                src="assets/images/water_cons.jpg"
+                data-img="water_cons"
+                alt="Water consumption — peaceful river landscape"
+              />
+            </div>
+            <div class="tracker-body">
+              <div class="tag">💧 Water</div>
+              <h3>Water Consumption</h3>
+              <p>Log daily water use and discover where you're consuming the most — from showers to garden irrigation.</p>
+              <div class="progress-wrap">
+                <div class="progress-header">
+                  <span>Daily goal</span><span>54 L / 70 L</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="77%" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Recycling -->
+          <article class="tracker-card fade-up">
+            <div class="tracker-img">
+              <img
+                src="assets/images/recycle_act.jpg"
+                data-img="waste"
+                alt="Recycling activity world map"
+              />
+            </div>
+            <div class="tracker-body">
+              <div class="tag">♻️ Recycling</div>
+              <h3>Recycling Activity</h3>
+              <p>Record what materials you recycle each week and compare your impact with the community average.</p>
+              <div class="progress-wrap">
+                <div class="progress-header">
+                  <span>Weekly streak</span><span>5 / 7 days</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="71%" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Transport -->
+          <article class="tracker-card fade-up">
+            <div class="tracker-img">
+              <img
+                src="assets/images/transport_foot.jpg"
+                data-img="transport_foot"
+                alt="Transportation footprint — community green living"
+              />
+            </div>
+            <div class="tracker-body">
+              <div class="tag">🚌 Transport</div>
+              <h3>Transportation Footprint</h3>
+              <p>Compare car trips vs public transport vs cycling to see exactly how many kg of CO₂ you're saving each month.</p>
+              <div class="progress-wrap">
+                <div class="progress-header">
+                  <span>Green trips this week</span><span>4 / 5</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="80%" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         SUCCESS STORIES / TESTIMONIALS
+    ════════════════════════════════════════════ -->
+    <section id="stories" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Success Stories</span>
+          <h2 id="stories-title" class="section-title">Real people, real impact</h2>
+          <p class="section-sub">Hear from community members who transformed their habits and their lives.</p>
+        </div>
+
+        <div class="stories-grid">
+
+          <article class="story-card fade-up">
+            <div class="story-quote">"</div>
+            <p class="story-text">EcoVoyage completely changed how I think about my daily routine. I reduced my household emissions by 34% in just four months — and it honestly felt effortless.</p>
+            <div class="story-author">
+              <div class="story-avatar">🌿</div>
+              <div class="story-info">
+                <div class="stars">★★★★★</div>
+                <strong>Amira Hassan</strong>
+                <span>Environmental educator, Cairo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card fade-up">
+            <div class="story-quote">"</div>
+            <p class="story-text">The tracker dashboard is eye-opening. I never realised how much water my household wasted until I saw the numbers. We've cut usage by half since joining.</p>
+            <div class="story-author">
+              <div class="story-avatar">🌊</div>
+              <div class="story-info">
+                <div class="stars">★★★★★</div>
+                <strong>Luca Ferretti</strong>
+                <span>Urban farmer, Milan</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card fade-up">
+            <div class="story-quote">"</div>
+            <p class="story-text">I started using public transport after seeing my transportation footprint on the dashboard. Six months later, I've saved money, lost weight, and sleep better. Win-win-win.</p>
+            <div class="story-author">
+              <div class="story-avatar">🚌</div>
+              <div class="story-info">
+                <div class="stars">★★★★★</div>
+                <strong>Priya Nair</strong>
+                <span>Software engineer, Bangalore</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         GALLERY SECTION
+    ════════════════════════════════════════════ -->
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Gallery</span>
+          <h2 id="gallery-title" class="section-title">Green moments from our world</h2>
+          <p class="section-sub">A visual journey through the sustainable choices our community is making every day.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+          <div class="gallery-item large fade-up">
+            <img src="assets/images/solar.jpg" data-img="solar" alt="Solar panels and wind turbines at sunset" />
+            <div class="gallery-overlay"><span>Renewable Energy</span></div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="assets/images/trees.jpg" data-img="trees" alt="Hands planting a tree sapling" />
+            <div class="gallery-overlay"><span>Plant a Tree</span></div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="assets/images/water_cons.jpg" data-img="water_cons" alt="Clean river in a lush landscape" />
+            <div class="gallery-overlay"><span>Clean Water</span></div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="assets/images/transport.jpg" data-img="transport" alt="Eco transport options" />
+            <div class="gallery-overlay"><span>Green Transport</span></div>
+          </div>
+
+          <div class="gallery-item large fade-up">
+            <img src="assets/images/trans_eco.jpg" data-img="trans_eco" alt="Electric trolleybus through forest" />
+            <div class="gallery-overlay"><span>Public Transport</span></div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="assets/images/waste.jpg" data-img="waste" alt="Composting organic waste" />
+            <div class="gallery-overlay"><span>Composting</span></div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="assets/images/transport_foot.jpg" data-img="transport_foot" alt="Community sustainable living" />
+            <div class="gallery-overlay"><span>Community Living</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         CONTACT SECTION
+    ════════════════════════════════════════════ -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left: Info -->
+          <div class="contact-info fade-up">
+            <span class="section-label">Get in Touch</span>
+            <h2 id="contact-title" class="section-title" style="text-align:left">
+              Start your eco journey today
+            </h2>
+            <p class="section-sub" style="text-align:left;margin-left:0">
+              Have a question, partnership idea, or just want to say hello? We'd love to hear from you.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-item-icon">📧</div>
+                <div>
+                  <strong>Email us</strong>
+                  <span>hello@ecovoyage.green</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">🌍</div>
+                <div>
+                  <strong>Global community</strong>
+                  <span>Members in 60+ countries</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">🕐</div>
+                <div>
+                  <strong>Response time</strong>
+                  <span>Within 24 hours</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-img">
+              <img
+                src="assets/images/clean_revier.jpg"
+                data-img="water_cons"
+                alt="Clean river ecosystem with fish"
+              />
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="fade-up">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Amira Hassan" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="amira@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="How can we help?" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your eco goals or questions…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">
+                🌿 Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <img src="assets/images/logo.png" alt="EcoVoyage" onerror="this.style.display='none'" />
+            Eco<span>Voyage</span>
+          </a>
+          <p>Empowering everyday people to make the sustainable choices that add up to a healthier planet for all of us.</p>
+          <blockquote class="footer-quote">
+            "We do not inherit the Earth from our ancestors — we borrow it from our children."
+          </blockquote>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#eco-tips">Eco Tips</a></li>
+            <li><a href="#tracker">Tracker</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#contact">Join Community</a></li>
+            <li><a href="#eco-tips">Sustainability Guide</a></li>
+            <li><a href="#tracker">Footprint Calculator</a></li>
+            <li><a href="#stories">Success Stories</a></li>
+            <li><a href="#contact">Newsletter</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <p style="font-size:.87rem;margin-bottom:1rem;color:rgba(255,255,255,.55)">Stay updated with daily eco tips and community wins.</p>
+          <div class="social-links">
+            <a class="social-btn" href="#" aria-label="Twitter / X">𝕏</a>
+            <a class="social-btn" href="#" aria-label="Instagram">📸</a>
+            <a class="social-btn" href="#" aria-label="Facebook">f</a>
+            <a class="social-btn" href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 EcoVoyage. All rights reserved.</span>
+        <span>Made with 💚 for the planet</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- Base64 image data (generated from your uploaded images) -->
+  <script src="assets/js/images.js"></script>
+
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
